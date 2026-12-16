@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none" role="img" aria-label="Civic infrastructure and digital issue tracking illustration">
+  <rect width="560" height="440" rx="20" fill="#EAF5F2"/>
+  <circle cx="470" cy="76" r="56" fill="#34B6A4" fill-opacity="0.14"/>
+  <circle cx="82" cy="366" r="70" fill="#17324D" fill-opacity="0.06"/>
+
+  <!-- City skyline backdrop -->
+  <path d="M40 318H520" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+  <rect x="64" y="218" width="54" height="100" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="76" y="232" width="12" height="14" rx="2" fill="#EAF5F2"/>
+  <rect x="94" y="232" width="12" height="14" rx="2" fill="#EAF5F2"/>
+  <rect x="76" y="256" width="12" height="14" rx="2" fill="#EAF5F2"/>
+  <rect x="94" y="256" width="12" height="14" rx="2" fill="#34B6A4" fill-opacity="0.35"/>
+
+  <rect x="424" y="196" width="70" height="122" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="438" y="212" width="16" height="16" rx="2" fill="#EAF5F2"/>
+  <rect x="462" y="212" width="16" height="16" rx="2" fill="#EAF5F2"/>
+  <rect x="438" y="238" width="16" height="16" rx="2" fill="#34B6A4" fill-opacity="0.35"/>
+  <rect x="462" y="238" width="16" height="16" rx="2" fill="#EAF5F2"/>
+  <rect x="438" y="264" width="40" height="54" rx="2" fill="#F5F7FA"/>
+
+  <!-- Main civic portal card -->
+  <rect x="130" y="64" width="298" height="278" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="130" y="64" width="298" height="44" rx="14" fill="#17324D"/>
+  <rect x="130" y="94" width="298" height="14" fill="#17324D"/>
+  <circle cx="154" cy="86" r="5" fill="#34B6A4"/>
+  <rect x="168" y="81" width="96" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="356" y="79" width="54" height="14" rx="7" fill="#176B67"/>
+
+  <!-- Map preview block -->
+  <rect x="150" y="124" width="258" height="92" rx="10" fill="#F5F7FA" stroke="#E2E8F0"/>
+  <path d="M150 166H408M226 124V216M334 124V216" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M174 196C205 170 250 172 282 152C312 133 345 148 386 138" stroke="#176B67" stroke-width="2.5" stroke-dasharray="5 4"/>
+
+  <!-- Location pins -->
+  <circle cx="282" cy="152" r="14" fill="#34B6A4" fill-opacity="0.22"/>
+  <circle cx="282" cy="152" r="7" fill="#176B67"/>
+  <circle cx="282" cy="152" r="3" fill="#FFFFFF"/>
+
+  <circle cx="204" cy="176" r="10" fill="#D99A28" fill-opacity="0.24"/>
+  <circle cx="204" cy="176" r="5" fill="#D99A28"/>
+
+  <!-- Status ticket rows -->
+  <rect x="150" y="230" width="258" height="42" rx="8" fill="#F5F7FA" stroke="#E2E8F0"/>
+  <rect x="162" y="242" width="20" height="20" rx="5" fill="#EAF5F2"/>
+  <path d="M167 252L170.5 255.5L177 248.5" stroke="#21865B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="192" y="242" width="110" height="8" rx="4" fill="#17324D"/>
+  <rect x="192" y="255" width="76" height="6" rx="3" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="330" y="242" width="66" height="18" rx="9" fill="#21865B" fill-opacity="0.14"/>
+  <rect x="342" y="248" width="42" height="6" rx="3" fill="#21865B"/>
+
+  <rect x="150" y="282" width="258" height="42" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="162" y="294" width="20" height="20" rx="5" fill="#FEF3C7"/>
+  <circle cx="172" cy="304" r="4" fill="#D99A28"/>
+  <rect x="192" y="294" width="124" height="8" rx="4" fill="#243447"/>
+  <rect x="192" y="307" width="84" height="6" rx="3" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="330" y="294" width="66" height="18" rx="9" fill="#176B67" fill-opacity="0.14"/>
+  <rect x="340" y="300" width="46" height="6" rx="3" fill="#176B67"/>
+
+  <!-- Floating notification badge -->
+  <rect x="340" y="32" width="184" height="58" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <circle cx="368" cy="61" r="14" fill="#EAF5F2"/>
+  <path d="M362 61L366 65L375 56" stroke="#176B67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="49" width="108" height="8" rx="4" fill="#17324D"/>
+  <rect x="392" y="64" width="82" height="7" rx="3.5" fill="#34B6A4"/>
+
+  <!-- Bottom progress pill -->
+  <rect x="52" y="338" width="204" height="54" rx="12" fill="#17324D"/>
+  <circle cx="80" cy="365" r="12" fill="#34B6A4" fill-opacity="0.22"/>
+  <path d="M75 365H85M80 360V370" stroke="#34B6A4" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="102" y="354" width="112" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="102" y="369" width="78" height="6" rx="3" fill="#EAF5F2" fill-opacity="0.7"/>
+</svg>

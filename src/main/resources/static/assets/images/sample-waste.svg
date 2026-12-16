@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" role="img" aria-label="Sample waste management issue illustration">
+  <rect width="400" height="240" fill="#F5F7FA"/>
+  <rect y="182" width="400" height="58" fill="#E2E8F0"/>
+  <rect x="148" y="92" width="104" height="96" rx="8" fill="#176B67"/>
+  <rect x="140" y="78" width="120" height="16" rx="6" fill="#17324D"/>
+  <rect x="182" y="66" width="36" height="12" rx="4" fill="#17324D"/>
+  <path d="M174 114V166M200 114V166M226 114V166" stroke="#34B6A4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="268" cy="176" r="14" fill="#D99A28" fill-opacity="0.75"/>
+  <circle cx="132" cy="178" r="12" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="12" y="12" width="136" height="26" rx="6" fill="#17324D" fill-opacity="0.86"/>
+  <text x="24" y="29" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SAMPLE PREVIEW IMAGE</text>
+</svg>

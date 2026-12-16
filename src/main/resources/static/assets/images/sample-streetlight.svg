@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" role="img" aria-label="Sample streetlight outage illustration">
+  <rect width="400" height="240" fill="#17324D"/>
+  <circle cx="80" cy="54" r="2" fill="#94A3B8"/>
+  <circle cx="320" cy="48" r="2" fill="#94A3B8"/>
+  <circle cx="290" cy="84" r="1.5" fill="#94A3B8"/>
+  <rect y="192" width="400" height="48" fill="#0F2337"/>
+  <rect x="188" y="64" width="12" height="132" fill="#64748B"/>
+  <path d="M194 68H254" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+  <rect x="240" y="68" width="32" height="14" rx="7" fill="#334155"/>
+  <path d="M256 96L266 114H246L256 96Z" fill="#D99A28"/>
+  <circle cx="256" cy="109" r="2" fill="#17324D"/>
+  <rect x="12" y="12" width="136" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.16"/>
+  <text x="24" y="29" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SAMPLE PREVIEW IMAGE</text>
+</svg>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Complaints – Fixora Admin Portal</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link rel="stylesheet" href="../css/components.css?v=2">
+  <link rel="stylesheet" href="../css/dashboards.css?v=2">
+  <link rel="stylesheet" href="../css/responsive.css?v=2">
+</head>
+<body data-page="admin-complaints" class="role-admin">
+  <div class="dashboard-shell">
+    <div class="sidebar-overlay"></div>
+    <aside class="dashboard-sidebar" aria-label="Admin Navigation">
+      <div class="sidebar-brand">
+        <a href="../index.html" class="sidebar-brand-link">
+          <img src="../assets/icons/favicon.svg" alt="" width="34" height="34">
+          <div><span class="sidebar-brand-title">Fixora</span><span class="sidebar-role-tag">Admin Portal</span></div>
+        </a>
+        <button type="button" class="sidebar-close-btn" data-sidebar-close aria-label="Close sidebar">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <span class="sidebar-section-label">Operations</span>
+        <a href="dashboard.html" class="sidebar-link">Dashboard</a>
+        <a href="complaints.html" class="sidebar-link active">All Complaints</a>
+        <a href="officers.html" class="sidebar-link">Manage Officers</a>
+        <a href="departments.html" class="sidebar-link">Departments</a>
+        <a href="categories.html" class="sidebar-link">Categories</a>
+        <a href="analytics.html" class="sidebar-link">Analytics</a>
+        <span class="sidebar-section-label">Account</span>
+        <a href="notifications.html" class="sidebar-link">Notifications</a>
+        <a href="profile.html" class="sidebar-link">Profile</a>
+      </nav>
+      <div class="sidebar-footer"><button type="button" class="sidebar-link" data-logout-trigger>Logout</button></div>
+    </aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div class="topbar-left">
+          <button type="button" class="sidebar-toggle-btn" data-sidebar-open aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 class="topbar-title">All Complaints</h1>
+        </div>
+        <div class="topbar-right"></div>
+      </header>
+
+      <main class="dashboard-content">
+        <div class="card">
+          <div class="table-toolbar">
+            <div class="filter-group">
+              <input type="search" id="admin-search" class="form-control filter-search" placeholder="Search complaint #, title, or citizen..." aria-label="Search complaints">
+              <select id="admin-filter-category" class="form-select" aria-label="Filter by category"><option value="">All Categories</option></select>
+              <select id="admin-filter-dept" class="form-select" aria-label="Filter by department"><option value="">All Departments</option></select>
+              <select id="admin-filter-officer" class="form-select" aria-label="Filter by officer"><option value="">All Officers</option></select>
+              <select id="admin-filter-priority" class="form-select" aria-label="Filter by priority">
+                <option value="">All Priorities</option>
+                <option value="URGENT">Urgent</option>
+                <option value="HIGH">High</option>
+                <option value="MEDIUM">Medium</option>
+                <option value="LOW">Low</option>
+              </select>
+              <select id="admin-filter-status" class="form-select" aria-label="Filter by status">
+                <option value="">All Statuses</option>
+                <option value="SUBMITTED">Submitted</option>
+                <option value="UNDER_REVIEW">Under Review</option>
+                <option value="ASSIGNED">Assigned</option>
+                <option value="IN_PROGRESS">In Progress</option>
+                <option value="RESOLVED">Resolved</option>
+                <option value="CLOSED">Closed</option>
+                <option value="REOPENED">Reopened</option>
+                <option value="REJECTED">Rejected</option>
+              </select>
+              <select id="admin-sort" class="form-select" aria-label="Sort complaints">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Complaint #</th>
+                  <th>Title</th>
+                  <th>Citizen</th>
+                  <th>Category</th>
+                  <th>Department</th>
+                  <th>Assigned Officer</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-complaints-tbody"></tbody>
+            </table>
+          </div>
+          <div id="admin-pagination" class="pagination-bar"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/sample-data.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

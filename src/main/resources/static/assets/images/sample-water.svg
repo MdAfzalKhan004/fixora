@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" role="img" aria-label="Sample water supply leak illustration">
+  <rect width="400" height="240" fill="#EAF5F2"/>
+  <rect y="170" width="400" height="70" fill="#CBD5E1"/>
+  <rect x="40" y="118" width="320" height="24" rx="6" fill="#176B67"/>
+  <rect x="176" y="110" width="48" height="40" rx="6" fill="#17324D"/>
+  <path d="M200 150C188 168 184 180 184 188C184 197 191 204 200 204C209 204 216 197 216 188C216 180 212 168 200 150Z" fill="#34B6A4"/>
+  <ellipse cx="200" cy="212" rx="88" ry="12" fill="#34B6A4" fill-opacity="0.35"/>
+  <rect x="12" y="12" width="136" height="26" rx="6" fill="#17324D" fill-opacity="0.86"/>
+  <text x="24" y="29" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="600">SAMPLE PREVIEW IMAGE</text>
+</svg>

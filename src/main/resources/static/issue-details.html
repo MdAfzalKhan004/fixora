@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public Issue Details – Fixora</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/dashboards.css?v=2">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
+</head>
+<body data-page="issue-details">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo"><img src="assets/images/fixora-logo.svg" alt="Fixora"></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="explore-issues.html" class="nav-link active">Explore Issues</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-nav-drawer" class="mobile-drawer" data-mobile-drawer>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+        <li><a href="explore-issues.html" class="nav-link active">Explore Issues</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-block">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-block">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="section-sm">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="explore-issues.html">Explore Issues</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Public Issue Details</span>
+      </nav>
+
+      <div id="public-issue-detail-root">
+        <div class="state-box">
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading public issue details...</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 Fixora Smart Issue Reporting Platform.</span>
+        <span><a href="explore-issues.html" style="color:#EAF5F2;">Back to Explore Issues</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/sample-data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

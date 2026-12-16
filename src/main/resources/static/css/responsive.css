@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Fixora – Responsive Breakpoints
+   Tested targets: 1440px, 1366px, 768px, 375px
+   ========================================================================== */
+
+/* Laptop & Medium Desktop (<= 1200px) */
+@media (max-width: 1200px) {
+  .kpi-grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .issues-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+}
+
+/* Tablet (<= 992px) */
+@media (max-width: 992px) {
+  .nav-menu,
+  .navbar > .nav-actions {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .ai-feature-box,
+  .auth-main,
+  .dashboard-grid-2,
+  .detail-split {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid,
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid-equal {
+    grid-template-columns: 1fr;
+  }
+
+  /* Responsive Dashboard Sidebar Drawer */
+  .dashboard-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .dashboard-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn,
+  .sidebar-toggle-btn {
+    display: inline-flex;
+  }
+
+  .dashboard-main {
+    margin-left: 0;
+  }
+}
+
+/* Small Tablet / Large Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .hero {
+    padding: 2.75rem 0 3rem;
+  }
+
+  .form-row-2,
+  .form-row-3,
+  .detail-meta-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-feature-box {
+    padding: 2rem 1.4rem;
+  }
+
+  .cta-banner {
+    padding: 2.25rem 1.35rem;
+  }
+
+  .filter-group .form-control,
+  .filter-group .form-select,
+  .filter-search {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .preview-portal-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile (<= 520px, including 375px) */
+@media (max-width: 520px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .dashboard-content {
+    padding: 1rem;
+  }
+
+  .dashboard-topbar {
+    padding: 0 1rem;
+  }
+
+  .user-meta {
+    display: none;
+  }
+
+  .stats-grid,
+  .kpi-grid,
+  .kpi-grid-5,
+  .categories-grid,
+  .steps-grid,
+  .issues-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .auth-info-panel,
+  .auth-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .card-header,
+  .card-body,
+  .table-toolbar,
+  .pagination-bar {
+    padding: 1rem;
+  }
+
+  .notification-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

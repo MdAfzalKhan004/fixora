@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixora – Smart Issue Reporting Platform</title>
+  <meta name="description" content="Report everyday public infrastructure issues, connect with the right municipal authorities, and track resolution transparently with Fixora.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Fixora Home">
+        <img src="assets/images/fixora-logo.svg" alt="Fixora Smart Civic Portal">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="explore-issues.html" class="nav-link">Explore Issues</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-drawer" data-mobile-drawer>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+        <li><a href="explore-issues.html" class="nav-link">Explore Issues</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-block">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-block">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Civic Issue Reporting &amp; Resolution Portal
+          </span>
+          <h1 class="hero-title">Together, Let's Make Our Communities Better.</h1>
+          <p class="hero-description">
+            Report everyday problems, connect with the right authorities, and track their resolution. Your voice can make a difference.
+          </p>
+          <div class="hero-actions">
+            <a href="auth/login.html" class="btn btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              Report an Issue
+            </a>
+            <a href="explore-issues.html" class="btn btn-outline btn-lg">Explore Issues</a>
+          </div>
+          <div class="hero-trust-row">
+            <span class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Verified Department Routing
+            </span>
+            <span class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Transparent Status Timeline
+            </span>
+            <span class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Location-Tagged Reports
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/hero-civic.svg" alt="Fixora civic portal preview showing neighborhood issue map and live status updates">
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform Statistics Placeholders -->
+    <section class="section-sm" aria-labelledby="stats-heading">
+      <div class="container">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.25rem;">
+          <div>
+            <h2 id="stats-heading" style="font-size:1.35rem;margin-bottom:0.15rem;">Platform Activity Snapshot</h2>
+            <p style="font-size:0.88rem;margin:0;">Real-time public civic reporting metrics from the Fixora backend.</p>
+          </div>
+          <span class="badge badge-teal">Live Platform Metrics</span>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-highlight-card">
+            <div class="stat-highlight-top">
+              <span class="stat-highlight-label">Total Public Issues</span>
+              <span class="kpi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+            </div>
+            <div class="stat-highlight-value" data-stat="total">--</div>
+            <span class="stat-highlight-note">Publicly visible civic reports</span>
+          </article>
+
+          <article class="stat-highlight-card">
+            <div class="stat-highlight-top">
+              <span class="stat-highlight-label">Issues Resolved</span>
+              <span class="kpi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+            </div>
+            <div class="stat-highlight-value" data-stat="resolved">--</div>
+            <span class="stat-highlight-note">Resolved &amp; closed public cases</span>
+          </article>
+
+          <article class="stat-highlight-card">
+            <div class="stat-highlight-top">
+              <span class="stat-highlight-label">Active / In Progress</span>
+              <span class="kpi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            </div>
+            <div class="stat-highlight-value" data-stat="inProgress">--</div>
+            <span class="stat-highlight-note">Under review, assigned &amp; active</span>
+          </article>
+
+          <article class="stat-highlight-card">
+            <div class="stat-highlight-top">
+              <span class="stat-highlight-label">Active Departments</span>
+              <span class="kpi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4 8 4v14"/><path d="M9 9h1M9 13h1M14 9h1M14 13h1"/></svg></span>
+            </div>
+            <div class="stat-highlight-value" data-stat="departments">--</div>
+            <span class="stat-highlight-note">Municipal response units</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Issue Categories -->
+    <section class="section section-white" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Service Categories</span>
+          <h2 id="categories-heading" class="section-title">What Can You Report on Fixora?</h2>
+          <p class="section-subtitle">Select a civic category to browse public reports or submit a targeted issue directly to the responsible municipal department.</p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="explore-issues.html?category=Road%20Damage" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19L8 5M16 5l4 14M12 6v3M12 12v3M12 18v1"/></svg></span>
+            <h3>Road Damage</h3>
+            <p>Report potholes, sunken manholes, damaged curbs, and unsafe pedestrian crossings.</p>
+          </a>
+
+          <a href="explore-issues.html?category=Water%20Supply" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></span>
+            <h3>Water Supply</h3>
+            <p>Flag pipeline leaks, burst distribution mains, low water pressure, and supply disruptions.</p>
+          </a>
+
+          <a href="explore-issues.html?category=Electricity%20Problems" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            <h3>Electricity Problems</h3>
+            <p>Alert utility teams to damaged feeder cabinets, sagging cables, and local power hazards.</p>
+          </a>
+
+          <a href="explore-issues.html?category=Waste%20Management" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/></svg></span>
+            <h3>Waste Management</h3>
+            <p>Escalate overflowing public bins, missed collection schedules, and illegal waste dumping.</p>
+          </a>
+
+          <a href="explore-issues.html?category=Street%20Lighting" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1h6c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></span>
+            <h3>Street Lighting</h3>
+            <p>Identify dark street lamps, flickering poles, and unlit intersections affecting public safety.</p>
+          </a>
+
+          <a href="explore-issues.html?category=Drainage" class="category-card">
+            <span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15h18M3 19h18M7 11c1.5-2 3.5-2 5 0s3.5 2 5 0M7 7c1.5-2 3.5-2 5 0s3.5 2 5 0"/></svg></span>
+            <h3>Drainage</h3>
+            <p>Log clogged storm drains, street waterlogging, and blocked sanitation channels.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Simple 4-Step Process</span>
+          <h2 id="how-heading" class="section-title">How Fixora Works</h2>
+          <p class="section-subtitle">A structured workflow designed to move every citizen complaint from submission to verified resolution.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">1</span>
+            <h3>Report an Issue</h3>
+            <p>Sign in as a citizen, select the relevant issue category, and describe the problem clearly.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">2</span>
+            <h3>Provide Location and Details</h3>
+            <p>Attach clear photos, street address, nearby landmarks, and coordinates so crews locate the site fast.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">3</span>
+            <h3>Authorities Assign the Complaint</h3>
+            <p>Municipal administrators review priority, route the case to the right department, and assign an officer.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">4</span>
+            <h3>Track the Resolution</h3>
+            <p>Follow every milestone on your complaint timeline until the field team resolves and closes the issue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Reported Issues (Sample Preview) -->
+    <section class="section section-white" aria-labelledby="recent-issues-heading">
+      <div class="container">
+        <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
+          <div>
+            <span class="section-eyebrow">Community Feed</span>
+            <h2 id="recent-issues-heading" class="section-title" style="margin-bottom:0.35rem;">Recently Reported Issues</h2>
+            <p style="margin:0;">Latest publicly visible civic complaints submitted across neighborhoods.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;">
+            <a href="explore-issues.html" class="btn btn-outline">View All Public Issues</a>
+          </div>
+        </div>
+
+        <div id="home-recent-issues" class="issues-grid"></div>
+      </div>
+    </section>
+
+    <!-- AI-Powered Assistance (Future Capability) -->
+    <section class="section" aria-labelledby="ai-heading">
+      <div class="container">
+        <div class="ai-feature-box">
+          <div>
+            <span class="badge badge-teal" style="margin-bottom:1rem;">Smart Triage Enabled</span>
+            <h2 id="ai-heading">AI-Powered Triage &amp; Priority Assistance</h2>
+            <p>
+              Fixora provides intelligent assistance to support citizens and municipal administrators without replacing human oversight.
+            </p>
+            <div class="ai-pill-list">
+              <div class="ai-pill-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <div>
+                  <strong>Automatic Issue Categorization</strong>
+                  <span>Suggests the best-matching civic category and department based on complaint text.</span>
+                </div>
+              </div>
+              <div class="ai-pill-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <div>
+                  <strong>Priority Suggestions</strong>
+                  <span>Highlights potential safety hazards so administrators can escalate urgent repairs sooner.</span>
+                </div>
+              </div>
+              <div class="ai-pill-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 17 18 12 13 7"/><polyline points="6 17 11 12 6 7"/></svg>
+                <div>
+                  <strong>Faster Complaint Processing</strong>
+                  <span>Reduces manual sorting time while keeping final assignment authority with Administrators.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ai-preview-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;">
+              <strong style="color:var(--color-navy);font-size:0.95rem;">Automated Triage Example</strong>
+              <span class="badge badge-teal">Gemini + Fallback</span>
+            </div>
+            <div class="meta-item" style="margin-bottom:0.85rem;">
+              <span class="meta-item-label">Sample Complaint Input</span>
+              <span class="meta-item-value" style="font-weight:500;font-size:0.88rem;">"Exposed electrical junction box near school gate after heavy wind."</span>
+            </div>
+            <div class="detail-meta-grid">
+              <div class="meta-item">
+                <span class="meta-item-label">Suggested Category</span>
+                <span class="meta-item-value">Electricity Problems</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-item-label">Suggested Priority</span>
+                <span class="meta-item-value" style="color:var(--color-danger);">High / Urgent</span>
+              </div>
+            </div>
+            <p class="form-hint" style="margin:0.85rem 0 0;">Runs securely on the Spring Boot backend using Google Gemini AI when configured, with automatic rule-based fallback.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section class="section-sm" style="padding-bottom:4.5rem;">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready to Improve Your Neighborhood?</h2>
+          <p>Create your citizen account to submit reports with photos and location pinpointing, or explore active public complaints across the city.</p>
+          <div class="cta-banner-actions">
+            <a href="auth/register.html" class="btn btn-navy btn-lg">Create Citizen Account</a>
+            <a href="explore-issues.html" class="btn btn-outline-light btn-lg">Explore Public Issues</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">Fixora</div>
+          <p class="footer-text">Smart Issue Reporting Platform connecting citizens and municipal departments for transparent public service delivery.</p>
+          <div class="footer-social" aria-label="Social Links">
+            <a href="#main-content" aria-label="Fixora Twitter placeholder">X</a>
+            <a href="#main-content" aria-label="Fixora LinkedIn placeholder">in</a>
+            <a href="#main-content" aria-label="Fixora GitHub placeholder">GH</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Platform</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="explore-issues.html">Explore Issues</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Portals</div>
+          <ul class="footer-links">
+            <li><a href="auth/login.html">Portal Login</a></li>
+            <li><a href="auth/register.html">Citizen Registration</a></li>
+            <li><a href="citizen/dashboard.html">Citizen Portal</a></li>
+            <li><a href="admin/dashboard.html">Admin Portal</a></li>
+            <li><a href="officer/dashboard.html">Officer Portal</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Civic Support Desk</div>
+          <ul class="footer-links">
+            <li>Municipal Civic Center, Block A</li>
+            <li>support@fixora.local</li>
+            <li>Mon – Sat: 8:00 AM – 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Fixora Smart Issue Reporting Platform.</span>
+        <span>Built with Spring Boot, MySQL, HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/sample-data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

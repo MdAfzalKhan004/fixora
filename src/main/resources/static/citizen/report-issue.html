@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report an Issue – Fixora Citizen Portal</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link rel="stylesheet" href="../css/components.css?v=2">
+  <link rel="stylesheet" href="../css/dashboards.css?v=2">
+  <link rel="stylesheet" href="../css/responsive.css?v=2">
+</head>
+<body data-page="citizen-report" class="role-citizen">
+  <div class="dashboard-shell">
+    <div class="sidebar-overlay"></div>
+    <aside class="dashboard-sidebar" aria-label="Citizen Navigation">
+      <div class="sidebar-brand">
+        <a href="../index.html" class="sidebar-brand-link">
+          <img src="../assets/icons/favicon.svg" alt="" width="34" height="34">
+          <div><span class="sidebar-brand-title">Fixora</span><span class="sidebar-role-tag">Citizen Portal</span></div>
+        </a>
+        <button type="button" class="sidebar-close-btn" data-sidebar-close aria-label="Close sidebar">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <span class="sidebar-section-label">Menu</span>
+        <a href="dashboard.html" class="sidebar-link">Dashboard</a>
+        <a href="report-issue.html" class="sidebar-link active">Report an Issue</a>
+        <a href="my-complaints.html" class="sidebar-link">My Complaints</a>
+        <a href="notifications.html" class="sidebar-link">Notifications</a>
+        <a href="profile.html" class="sidebar-link">Profile</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button type="button" class="sidebar-link" data-logout-trigger>Logout</button>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div class="topbar-left">
+          <button type="button" class="sidebar-toggle-btn" data-sidebar-open aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 class="topbar-title">Report an Issue</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="user-pill"><span class="user-avatar">--</span><div class="user-meta"><span class="user-name">Loading...</span><span class="user-role">Citizen</span></div></div>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <div class="page-header-row">
+          <div>
+            <h2>Submit a New Civic Complaint</h2>
+            <p>Provide accurate location details and clear photos to help departments respond quickly.</p>
+          </div>
+          <a href="my-complaints.html" class="btn btn-outline">View My Complaints</a>
+        </div>
+
+        <div class="detail-split">
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Complaint Details Form</h3>
+              <span class="form-hint"><span class="required-star">*</span> Required fields</span>
+            </div>
+            <div class="card-body">
+              <div id="report-form-feedback"></div>
+              <form id="report-issue-form" class="form-grid" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="issue-title">
+                    <span>Complaint Title <span class="required-star">*</span></span>
+                    <span id="issue-title-counter" class="char-counter">0 / 150</span>
+                  </label>
+                  <input type="text" id="issue-title" class="form-control" maxlength="150" placeholder="e.g., Broken streetlight pole outside Metro Exit 2" required>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="form-label" for="issue-category">Issue Category <span class="required-star">*</span></label>
+                    <select id="issue-category" class="form-select" required>
+                      <option value="">Select a category...</option>
+                    </select>
+                    <span class="form-error"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="issue-priority">Priority (Optional)</label>
+                    <select id="issue-priority" class="form-select">
+                      <option value="">Auto (Use AI / Rule-Based Suggestion)</option>
+                      <option value="LOW">Low</option>
+                      <option value="MEDIUM">Medium</option>
+                      <option value="HIGH">High</option>
+                      <option value="URGENT">Urgent</option>
+                    </select>
+                    <span class="form-error"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="issue-description">
+                    <span>Detailed Description <span class="required-star">*</span></span>
+                    <span id="issue-desc-counter" class="char-counter">0 / 4000</span>
+                  </label>
+                  <textarea id="issue-description" class="form-textarea" maxlength="4000" placeholder="Describe the severity, safety impact, and how long the issue has been present (minimum 20 characters)..." required></textarea>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="form-label" for="issue-address">Location Address <span class="required-star">*</span></label>
+                    <input type="text" id="issue-address" class="form-control" placeholder="Street number &amp; road name" required>
+                    <span class="form-error"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="issue-area">Area / Ward <span class="required-star">*</span></label>
+                    <input type="text" id="issue-area" class="form-control" placeholder="e.g., Ward 4 – Central Market" required>
+                    <span class="form-error"></span>
+                  </div>
+                </div>
+
+                <div class="form-row-3">
+                  <div class="form-group">
+                    <label class="form-label" for="issue-landmark">Nearby Landmark</label>
+                    <input type="text" id="issue-landmark" class="form-control" placeholder="e.g., Opposite City Clinic">
+                    <span class="form-error"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="issue-lat">Latitude</label>
+                    <input type="text" id="issue-lat" class="form-control" placeholder="e.g., 12.9716">
+                    <span class="form-error"></span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="issue-lng">Longitude</label>
+                    <input type="text" id="issue-lng" class="form-control" placeholder="e.g., 77.5946">
+                    <span class="form-error"></span>
+                  </div>
+                </div>
+
+                <div>
+                  <button type="button" id="use-current-coords-btn" class="btn btn-mint btn-sm">Detect My Current Location</button>
+                </div>
+
+                <div class="form-group">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="issue-is-public" checked>
+                    <span>Make this complaint visible on the public Explore Issues directory (your name, email, and phone remain private)</span>
+                  </label>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="issue-images">Upload Supporting Photos (Max 5 images, 5 MB each)</label>
+                  <div id="issue-dropzone" class="upload-dropzone" tabindex="0" role="button" aria-label="Click or drag images to upload">
+                    <p style="margin-bottom:0.25rem;font-weight:600;color:var(--color-navy);">Click to browse or drag &amp; drop images here</p>
+                    <span class="form-hint">Supports JPG, JPEG, PNG, WebP (up to 5 files, 5 MB max per file).</span>
+                  </div>
+                  <input type="file" id="issue-images" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" multiple class="sr-only">
+                  <div id="issue-image-previews" class="upload-preview-grid"></div>
+                </div>
+
+                <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+                  <button type="submit" id="submit-complaint-btn" class="btn btn-primary btn-lg">Submit Complaint</button>
+                  <button type="reset" class="btn btn-outline btn-lg">Clear Form</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <aside style="display:grid;gap:1.25rem;">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title">Smart Triage Assistant</h3>
+                <span id="ai-source-badge" class="badge badge-teal">Ready</span>
+              </div>
+              <div class="card-body">
+                <div class="ai-suggestion-box">
+                  <div class="ai-suggestion-header">
+                    <span class="ai-suggestion-title">AI / Rule-Based Categorization</span>
+                  </div>
+                  <p class="form-hint" id="ai-explanation" style="margin-bottom:0.75rem;">
+                    Enter a title and description, then click Analyze to get a category and priority suggestion.
+                  </p>
+                  <div class="meta-item" style="margin-bottom:0.5rem;">
+                    <span class="meta-item-label">Suggested Category</span>
+                    <span class="meta-item-value" id="ai-suggested-category">—</span>
+                  </div>
+                  <div class="meta-item" style="margin-bottom:0.5rem;">
+                    <span class="meta-item-label">Suggested Priority</span>
+                    <span class="meta-item-value" id="ai-suggested-priority">—</span>
+                  </div>
+                  <div class="meta-item" style="margin-bottom:0.75rem;">
+                    <span class="meta-item-label">Confidence / Source</span>
+                    <span class="meta-item-value" id="ai-confidence">—</span>
+                  </div>
+                  <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                    <button type="button" id="analyze-ai-btn" class="btn btn-primary btn-sm">Analyze Description</button>
+                    <button type="button" id="apply-ai-btn" class="btn btn-outline btn-sm" disabled>Apply Suggestion</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header"><h3 class="card-title">Submission Guidelines</h3></div>
+              <div class="card-body">
+                <ul style="list-style:none;display:grid;gap:0.65rem;font-size:0.88rem;color:var(--color-text-secondary);">
+                  <li>1. Report one distinct location or issue per complaint for accurate routing.</li>
+                  <li>2. Upload clear, daylight photos showing surrounding landmarks when safe to do so.</li>
+                  <li>3. Never include private medical or sensitive personal documents in photos.</li>
+                  <li>4. Emergency life-safety hazards should also be reported to local emergency services.</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/sample-data.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/citizen.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Public Issues – Fixora</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
+</head>
+<body data-page="explore-issues">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo"><img src="assets/images/fixora-logo.svg" alt="Fixora"></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="explore-issues.html" class="nav-link active">Explore Issues</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobile-nav-drawer" class="mobile-drawer" data-mobile-drawer>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+        <li><a href="explore-issues.html" class="nav-link active">Explore Issues</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="auth/login.html" class="btn btn-outline btn-block">Login</a>
+        <a href="auth/register.html" class="btn btn-primary btn-block">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Explore Public Issues</h1>
+        <p>Browse publicly visible civic reports across neighborhoods. Personal citizen contact details are never exposed here.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="alert alert-info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          <div>
+            <strong>Public Privacy Guarantee:</strong> Only complaints marked public by the reporting citizen appear in this directory. Personal citizen contact details are never exposed.
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:1.5rem;">
+          <div class="table-toolbar">
+            <div class="filter-group">
+              <input type="search" id="explore-search" class="form-control filter-search" placeholder="Search by complaint #, title, or area..." aria-label="Search public issues">
+              <select id="explore-category" class="form-select" aria-label="Filter by category">
+                <option value="">All Categories</option>
+              </select>
+              <select id="explore-priority" class="form-select" aria-label="Filter by priority">
+                <option value="">All Priorities</option>
+                <option value="URGENT">Urgent</option>
+                <option value="HIGH">High</option>
+                <option value="MEDIUM">Medium</option>
+                <option value="LOW">Low</option>
+              </select>
+              <select id="explore-status" class="form-select" aria-label="Filter by status">
+                <option value="">All Statuses</option>
+                <option value="SUBMITTED">Submitted</option>
+                <option value="UNDER_REVIEW">Under Review</option>
+                <option value="ASSIGNED">Assigned</option>
+                <option value="IN_PROGRESS">In Progress</option>
+                <option value="RESOLVED">Resolved</option>
+                <option value="CLOSED">Closed</option>
+                <option value="REOPENED">Reopened</option>
+              </select>
+              <select id="explore-sort" class="form-select" aria-label="Sort public issues">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+              </select>
+            </div>
+            <button type="button" id="explore-reset" class="btn btn-outline btn-sm">Reset Filters</button>
+          </div>
+          <div style="padding:0.75rem 1.4rem;background:#FAFCFE;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+            <span id="explore-result-count" class="form-hint" style="font-weight:600;">Loading public issues...</span>
+            <span class="badge badge-teal">Live Public Directory</span>
+          </div>
+        </div>
+
+        <div id="explore-issues-grid" class="issues-grid" style="margin-bottom:1.5rem;"></div>
+
+        <div class="card">
+          <div id="explore-pagination" class="pagination-bar"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 Fixora Smart Issue Reporting Platform.</span>
+        <span><a href="index.html" style="color:#EAF5F2;">Home</a> &middot; <a href="auth/login.html" style="color:#EAF5F2;">Report an Issue</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/sample-data.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

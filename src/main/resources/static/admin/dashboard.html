@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard – Fixora</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link rel="stylesheet" href="../css/components.css?v=2">
+  <link rel="stylesheet" href="../css/dashboards.css?v=2">
+  <link rel="stylesheet" href="../css/responsive.css?v=2">
+</head>
+<body data-page="admin-dashboard" class="role-admin">
+  <div class="dashboard-shell">
+    <div class="sidebar-overlay"></div>
+    <aside class="dashboard-sidebar" aria-label="Admin Navigation">
+      <div class="sidebar-brand">
+        <a href="../index.html" class="sidebar-brand-link">
+          <img src="../assets/icons/favicon.svg" alt="" width="34" height="34">
+          <div><span class="sidebar-brand-title">Fixora</span><span class="sidebar-role-tag">Admin Portal</span></div>
+        </a>
+        <button type="button" class="sidebar-close-btn" data-sidebar-close aria-label="Close sidebar">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <span class="sidebar-section-label">Operations</span>
+        <a href="dashboard.html" class="sidebar-link active">Dashboard</a>
+        <a href="complaints.html" class="sidebar-link">All Complaints</a>
+        <a href="officers.html" class="sidebar-link">Manage Officers</a>
+        <a href="departments.html" class="sidebar-link">Departments</a>
+        <a href="categories.html" class="sidebar-link">Categories</a>
+        <a href="analytics.html" class="sidebar-link">Analytics</a>
+        <span class="sidebar-section-label">Account</span>
+        <a href="notifications.html" class="sidebar-link">Notifications</a>
+        <a href="profile.html" class="sidebar-link">Profile</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button type="button" class="sidebar-link" data-logout-trigger>Logout</button>
+      </div>
+    </aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div class="topbar-left">
+          <button type="button" class="sidebar-toggle-btn" data-sidebar-open aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 class="topbar-title">Administrator Overview</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="user-pill"><span class="user-avatar">--</span><div class="user-meta"><span class="user-name">Loading...</span><span class="user-role">Administrator</span></div></div>
+        </div>
+      </header>
+
+      <main class="dashboard-content">
+        <div class="page-header-row">
+          <div>
+            <h2>Municipal Operations Control</h2>
+            <p>Review incoming complaints, assign departments, and monitor city-wide resolution performance.</p>
+          </div>
+          <a href="complaints.html" class="btn btn-primary">Manage All Complaints</a>
+        </div>
+
+        <section class="kpi-grid kpi-grid-5" aria-label="Admin KPI Summary">
+          <article class="kpi-card">
+            <div class="kpi-card-top"><span class="kpi-label">Total Complaints</span></div>
+            <div class="kpi-value" data-kpi="total">--</div>
+            <span class="kpi-sub">All submitted complaints</span>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-card-top"><span class="kpi-label">Pending Review</span></div>
+            <div class="kpi-value" data-kpi="pending">--</div>
+            <span class="kpi-sub">Submitted &amp; Under Review</span>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-card-top"><span class="kpi-label">Active Workflow</span></div>
+            <div class="kpi-value" data-kpi="active">--</div>
+            <span class="kpi-sub" data-kpi-sub="active">Assigned, In Progress &amp; Reopened</span>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-card-top"><span class="kpi-label">Resolved &amp; Closed</span></div>
+            <div class="kpi-value" data-kpi="resolved">--</div>
+            <span class="kpi-sub" data-kpi-sub="resolved">Completed civic cases</span>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-card-top"><span class="kpi-label">Rejected</span></div>
+            <div class="kpi-value" data-kpi="rejected">--</div>
+            <span class="kpi-sub">Closed during triage</span>
+          </article>
+        </section>
+
+        <div class="dashboard-grid-equal">
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Category-Wise Overview</h3></div>
+            <div class="card-body"><div id="admin-category-bars" class="bar-chart-list"></div></div>
+          </div>
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Priority Distribution</h3></div>
+            <div class="card-body"><div id="admin-priority-bars" class="bar-chart-list"></div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:1.5rem;">
+          <div class="card-header">
+            <h3 class="card-title">Recent Complaints Queue</h3>
+            <a href="complaints.html" class="btn btn-outline btn-sm">Open Full Queue</a>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Complaint #</th>
+                  <th>Title</th>
+                  <th>Citizen</th>
+                  <th>Department</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="admin-recent-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-equal">
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Department Overview</h3></div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead><tr><th>Department</th><th>Officers</th><th>Complaints</th><th>Status</th></tr></thead>
+                <tbody id="admin-dept-perf-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Operations Summary</h3>
+              <a href="analytics.html" class="btn btn-outline btn-sm">Full Analytics</a>
+            </div>
+            <div class="card-body">
+              <div id="admin-ops-summary" class="detail-meta-grid"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/sample-data.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

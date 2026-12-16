@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics – Fixora Admin Portal</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link rel="stylesheet" href="../css/components.css?v=2">
+  <link rel="stylesheet" href="../css/dashboards.css?v=2">
+  <link rel="stylesheet" href="../css/responsive.css?v=2">
+</head>
+<body data-page="admin-analytics" class="role-admin">
+  <div class="dashboard-shell">
+    <div class="sidebar-overlay"></div>
+    <aside class="dashboard-sidebar" aria-label="Admin Navigation">
+      <div class="sidebar-brand">
+        <a href="../index.html" class="sidebar-brand-link">
+          <img src="../assets/icons/favicon.svg" alt="" width="34" height="34">
+          <div><span class="sidebar-brand-title">Fixora</span><span class="sidebar-role-tag">Admin Portal</span></div>
+        </a>
+        <button type="button" class="sidebar-close-btn" data-sidebar-close aria-label="Close sidebar">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <span class="sidebar-section-label">Operations</span>
+        <a href="dashboard.html" class="sidebar-link">Dashboard</a>
+        <a href="complaints.html" class="sidebar-link">All Complaints</a>
+        <a href="officers.html" class="sidebar-link">Manage Officers</a>
+        <a href="departments.html" class="sidebar-link">Departments</a>
+        <a href="categories.html" class="sidebar-link">Categories</a>
+        <a href="analytics.html" class="sidebar-link active">Analytics</a>
+        <span class="sidebar-section-label">Account</span>
+        <a href="notifications.html" class="sidebar-link">Notifications</a>
+        <a href="profile.html" class="sidebar-link">Profile</a>
+      </nav>
+      <div class="sidebar-footer"><button type="button" class="sidebar-link" data-logout-trigger>Logout</button></div>
+    </aside>
+
+    <div class="dashboard-main">
+      <header class="dashboard-topbar">
+        <div class="topbar-left">
+          <button type="button" class="sidebar-toggle-btn" data-sidebar-open aria-label="Open navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 class="topbar-title">Platform Analytics</h1>
+        </div>
+        <div class="topbar-right"></div>
+      </header>
+
+      <main class="dashboard-content">
+        <section class="kpi-grid" aria-label="Resolution Metrics">
+          <article class="kpi-card">
+            <span class="kpi-label">Total Complaints</span>
+            <div class="kpi-value" data-analytics="total">--</div>
+            <span class="kpi-sub">All recorded civic tickets</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Resolved &amp; Closed</span>
+            <div class="kpi-value" data-analytics="resolved">--</div>
+            <span class="kpi-sub">Completed resolutions</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Resolution Rate</span>
+            <div class="kpi-value" data-analytics="rate">--</div>
+            <span class="kpi-sub">Share resolved or closed</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Citizen Feedback Avg.</span>
+            <div class="kpi-value" data-analytics="rating">--</div>
+            <span class="kpi-sub">Out of 5.0</span>
+          </article>
+        </section>
+
+        <div class="dashboard-grid-equal">
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Status Distribution</h3></div>
+            <div class="card-body"><div id="analytics-status-bars" class="bar-chart-list"></div></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Department Distribution</h3></div>
+            <div class="card-body"><div id="analytics-dept-bars" class="bar-chart-list"></div></div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid-equal">
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Category Distribution</h3></div>
+            <div class="card-body"><div id="analytics-category-bars" class="bar-chart-list"></div></div>
+          </div>
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Priority Distribution</h3></div>
+            <div class="card-body"><div id="analytics-priority-bars" class="bar-chart-list"></div></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/sample-data.js"></script>
+  <script src="../js/validation.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
