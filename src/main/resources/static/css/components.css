@@ -271,6 +271,7 @@
   margin: 0;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -1096,4 +1097,38 @@
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--color-navy);
+}
+
+/* Keep longer admin forms inside the viewport with a scrollable body. */
+#officer-modal .modal-dialog,
+#cat-modal .modal-dialog {
+  height: 90vh;
+  max-height: calc(100vh - 2rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#officer-modal #officer-form,
+#cat-modal #cat-form {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+#officer-modal .modal-body,
+#cat-modal .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+#officer-modal .modal-header,
+#officer-modal .modal-footer,
+#cat-modal .modal-header,
+#cat-modal .modal-footer {
+  flex-shrink: 0;
 }
